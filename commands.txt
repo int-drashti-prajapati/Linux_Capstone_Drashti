@@ -1,0 +1,51 @@
+mkdir Linux_Capstone_Drashti
+  212  mkdir -p src/scripts
+  213  mkdir config
+  214  mkdit logs
+  215  mkdir logs
+  216  mkdir backup
+  217  clear
+  218  cd Linux_Capstoen_Drashti
+  219  cd Linux_Capstone_Drashti
+  220  mkdir -p src/scripts
+  221  mkdir config
+  222  mkdir logs
+  223  mkdir backup
+  224  tree
+  225  cd logs
+  226  touch system_info.txt
+  227  date >> logs
+  228  date >> logs/system_info.txt
+  229  cate >> system_info.txt
+  230  cat >> system_info.txt
+  231  date >> system_info.txt
+  232  cat system_info.txt 
+  233  free -h  >> system_info.txt 
+  234  df -h >> system_info.txt 
+  235  cat system_info.txt 
+  236  cd ..
+  237  cd config
+  238  touch database.cfg
+  239  chmod 640 databse.cfg
+  240  chmod 640 database.cfg
+  241  touch secret_key.pem
+  242  top
+  243  htop
+  244  ps aux | cd ..
+  245  cd src
+  246  cd ..
+  247  cd src
+  248  touch active_process.txt
+  249  mv active_process.txt active_processes.txt
+  250  ps aux | grep -E  "bash|terminal"
+  251  ps aux | grep -E "bash|terminal" > active_processes.txt
+  252  git init
+  253  sudo apt install git
+  254  git init
+  255  touc .girignour
+  256  touch .girignour
+  257  echo "*.pem" >> .gitignour
+  258  cd ..
+  259  touch commands.txt
+  260  history
+
